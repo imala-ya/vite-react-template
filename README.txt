@@ -15,7 +15,7 @@ El código original incluido se entrega para uso, modificación y publicación s
 Esto no concede automáticamente derechos sobre obras, videos, música, logos o marcas de terceros.
 
 CREADORES
-Los perfiles y enlaces de ELTRUENOZ, TEMIBL3 y YAMUCITA (https://esponsor.com/yamucita) se incluyen como enlaces públicos proporcionados para el sitio. No se presume que hayan autorizado la descarga, edición, redistribución o re-subida de sus contenidos.
+Los perfiles y enlaces de ELTRUENOZ y TEMIBL3 se incluyen como enlaces públicos proporcionados para el sitio. No se presume que hayan autorizado la descarga, edición, redistribución o re-subida de sus contenidos.
 Antes de reutilizar clips, música, logos o material fuera de los reproductores oficiales, documenta la autorización en AUTORIZACIONES-CREADORES.txt.
 
 REPRODUCTORES
