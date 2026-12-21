@@ -9,16 +9,6 @@ window.SITE_CONFIG = {
   mainLink: "https://linkfly.to/RedesRed166",
   creators: [
     {
-      id: "yamucita",
-      name: "YAMUCITA",
-      tag: "CREADORA DE CONTENIDO",
-      bio: "Encuentra su contenido y sus enlaces oficiales en su página de Esponsor.",
-      avatar: "",
-      socials: [
-        { label: "ESponsor", url: "https://esponsor.com/yamucita" }
-      ]
-    },
-    {
       id: "eltruenoz",
       name: "ELTRUENOZ",
       tag: "CREADOR DESTACADO",
